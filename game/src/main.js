@@ -445,7 +445,7 @@ function stepSimulation(dt) {
     if (state.reel.snapped) {
       audio.playSnap();
       state.mode = 'idle';
-      setToast(state, 'LINE SNAPPED! EASE OFF DURING SURGES', 'danger', 2.2);
+      setToast(state, 'LINE SNAPPED! FISH & BAIT LOST', 'danger', 2.2);
     } else if (state.reel.landed) {
       const caught = applyCatchToState(state, state.reel.encounter);
       audio.playCatch(caught.isRare);
